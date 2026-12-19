@@ -1,7 +1,26 @@
-# Abhijith Magal L
-> Founder of Syntropy Earth, a climate-health advisory practice. Eight-plus years in global pharma and healthcare strategy.
+# Abhijith Magal
 
-## Links
-- Syntropy Earth (company): https://syntropyearth.com/
+> Abhijith Magal is the founder of Syntropy Earth, a climate health intelligence company in India. Syntropy Earth measures what heat does to the people a workplace, a school or a programme depends on, and publishes the free India Climate Health Atlas. He is the author of the Continuity Cohort Method (CCM) and the Implementation Partner Screening Standard (IPSS). Before Syntropy Earth he spent nine years in global pharmaceutical and healthcare work across more than 40 countries. He is based in Bengaluru.
+
+Note on the name: publications and the company use "Abhijith Magal". He is not Dr Abhijith S Magal, a nephrologist in Bengaluru, who is a different person.
+
+## Company
+- [Syntropy Earth](https://syntropyearth.com/): Climate health intelligence, starting with heat. Founded 2026.
+- [India Climate Health Atlas](https://syntropyearth.com/climate-health-atlas/): Free public tool, in preview. Days in a year that were hotter than a place is used to.
+- [Ask for a free look-back](https://syntropyearth.com/book/): The first step for a workplace or a school. Dates and daily counts in, one page back.
+- [About the founder](https://syntropyearth.com/about/)
+
+Status: no client season has been measured yet. The first measured seasons are planned from March 2027.
+
+## Published work
+- [The Continuity Cohort Method](https://syntropyearth.com/thinking/continuity-cohort-method/): method note DOI 10.5281/zenodo.22861246; study protocol DOI 10.5281/zenodo.22880413.
+- [Implementation Partner Screening Standard (IPSS) v1.0](https://syntropyearth.com/thinking/implementing-partner-screening/): standard DOI 10.5281/zenodo.22814160; white paper "Eligible Is Not Suitable" DOI 10.5281/zenodo.22823149.
+- Citation form: Magal, A. (2026). Publisher: Syntropy Earth.
+
+## Profiles
 - LinkedIn: https://www.linkedin.com/in/abhijithmagal
 - YouTube: https://www.youtube.com/@abhijithmagal
+- ORCID: https://orcid.org/0009-0005-4026-5462
+
+## Contact
+- hello@syntropyearth.com
